@@ -5,7 +5,7 @@
 	<version>1.0.0-SNAPSHOT</version>
 	<properties>
 		<nd4j.version>0.9.1</nd4j.version>
-		<log4j.version>2.22.0</log4j.version>
+		<log4j.version>2.25.3</log4j.version>
 	</properties>
 	<dependencies>
 		<!-- DeepLearning4Java -->
